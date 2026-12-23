@@ -34,7 +34,3 @@ The raw datasets are public and are not included. Download them and place them i
 2. Notebooks 02 and 03: put `aktr_kt_junyi.pt`, `processed/junyi_interactions.pkl` (from notebook 01), `expert_unit_graphs.json` and `junyi_graphs.pkl` in one folder, set `KT_ROOT2` to that folder and `KT_OUT3` to an output folder, then run the notebook.
 
 Optional settings: `KT_RUN` selects experiment groups (listed at the top of each notebook), `KT_SENS_SEEDS` sets the seeds of the sweep groups, and `KT_QUICK=1` (notebook 01) or `KT_QUICK3=1` (notebooks 02 and 03) runs a short test on a CPU.
-
-## Licence
-
-MIT (see `LICENSE`). The raw datasets remain under their providers' terms.
